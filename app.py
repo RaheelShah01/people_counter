@@ -233,7 +233,7 @@ if video_file and not st.session_state.processing_done:
 # Footer
 st.markdown("---")
 st.markdown("""
-<div style='text-align: center; color: #111F68; margin-top: 2rem;'>
+<div style='text-align: center; color: #111F68;'>
     <p>Made by <a href='https://techtics.ai' target='_blank' style='color: #042AFF; text-decoration: none; font-weight: bold;'>Techtics.ai</a></p>
 </div>
 """, unsafe_allow_html=True)
